@@ -18,7 +18,7 @@ const Career = () => {
                 <h4>B.Tech CSE (AI/ML)</h4>
                 <h5>VIT Bhopal</h5>
               </div>
-              <h3>2023</h3>
+              <h3>2024</h3>
             </div>
             <p>
               Started my B.Tech at VIT Bhopal with an AI/ML specialization and a CGPA around 8.3. Built the foundation in Java, data structures, ML fundamentals and deep learning, then moved from tutorials to shipping real projects.
